@@ -4,10 +4,10 @@
 const shedule = {
         week: [
             {
-                indexOfday: 0,   // Index day of week
-                from: 28800,     // Start work day this is number seconds from start the day
-                to: 63000,       // End work day this is number seconds from start the day
-                isActive: true   // Toggle active or not active this day. Possibly will need when schedule will be editing and need show some time
+                indexOfday: 0,   // Index of day
+                from: 28800,     // Start of work day this is number seconds from start the day
+                to: 63000,       // End of work day this is number seconds from start the day
+                isActive: true   // Toggler - active or not active this day. Possibly will need when schedule will be editing and need show some time
             }, {
                 indexOfday: 1,
                 from: 28800,
